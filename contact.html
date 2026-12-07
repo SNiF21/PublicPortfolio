@@ -30,17 +30,17 @@
       </header>
 
       <main class="mt-6">
-        <form id="contact-form" class="space-y-4" method="POST" data-formspree-id="your-form-id-here" novalidate>
+        <form id="contact-form" class="space-y-4" data-recipient="andreicatalin.colac@ulbsibiu.ro" novalidate>
+          <div>
+            <label for="subject" class="block text-sm text-stone-300">Email subject</label>
+            <input id="subject" name="subject" type="text" required minlength="3" maxlength="120" aria-describedby="subject-error" class="w-full rounded-lg border border-stone-700 bg-stone-900 px-3 py-2 text-sm text-stone-100" />
+            <p id="subject-error" class="form-error" role="alert"></p>
+          </div>
+
           <div>
             <label for="name" class="block text-sm text-stone-300">Name</label>
             <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-error" class="w-full rounded-lg border border-stone-700 bg-stone-900 px-3 py-2 text-sm text-stone-100" />
             <p id="name-error" class="form-error" role="alert"></p>
-          </div>
-
-          <div>
-            <label for="email" class="block text-sm text-stone-300">Email</label>
-            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" class="w-full rounded-lg border border-stone-700 bg-stone-900 px-3 py-2 text-sm text-stone-100" />
-            <p id="email-error" class="form-error" role="alert"></p>
           </div>
 
           <div>
